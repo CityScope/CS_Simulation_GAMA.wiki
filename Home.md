@@ -6,13 +6,13 @@ In order to create a GIS Map compatible with the CPG_CityScope_GAMA simulation, 
 
 |File Type|Definition|
 |---------|----------|
-|_layer.shp_|The main shapefile containing the actual geometry of the layer|
-|_layer.shx_|A file containing the positional index of each shape in the main shapefile|
-|_layer.dbf_|A file containing the attribute table for each shape in the main shapefile|
-|layer.prj|A file containing coordinate system and projection format for the main shapefile|
-|layer.cpg|A file containing the character encoding for the .dbf file|
+|layer.shp|The main shapefile containing the actual geometry of the layer|
+|layer.shx|A file containing the positional index of each shape in the main shapefile|
+|layer.dbf|A file containing the attribute table for each shape in the main shapefile|
+|_layer.prj_|A file containing coordinate system and projection format for the main shapefile|
+|_layer.cpg_|A file containing the character encoding for the .dbf file|
 
-*italicized files are mandatory
+*NOTE: italicized files are not mandatory
 
 
 
