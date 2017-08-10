@@ -4,9 +4,10 @@ The CPG_CityScope_GAMA pedestrian simulation currently relies on GIS (Geographic
 # Basic GIS Layer Structure
 In order to create a GIS Map compatible with the CPG_CityScope_GAMA simulation, you will need five GIS data ‘layers’. The GIS layers required to run the CPG_CityScope_GAMA simulation are vector layers, and will vary between point/line/polygon types. For more information on types of GIS data - specifically the types of vector GIS data - see https://www.gislounge.com/geodatabases-explored-vector-and-raster-data/. Each layer will be comprised of the same common file types and extensions. 
 
-Example:
-|table|example|
-|table|example|
+File types:
+|File Type|Definition|
+|---------|----------|
+
 
 
 
