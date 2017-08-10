@@ -4,17 +4,15 @@ The CPG_CityScope_GAMA pedestrian simulation currently relies on GIS (Geographic
 # Basic GIS Layer Structure
 In order to create a GIS Map compatible with the CPG_CityScope_GAMA simulation, you will need five GIS data ‘layers’. The GIS layers required to run the CPG_CityScope_GAMA simulation are vector layers, and will vary between point/line/polygon types. For more information on types of GIS data - specifically the types of vector GIS data - see https://www.gislounge.com/geodatabases-explored-vector-and-raster-data/. Each layer will be comprised of the same common file types and extensions. 
 
-File types:
-
 |File Type|Definition|
 |---------|----------|
-|layer.shp|The main shapefile containing the actual geometry of the layer|
-|layer.shx|A file containing the positional index of each shape in the main shapefile|
-|layer.dbf|A file containing the attribute table for each shape in the main shapefile|
+|_layer.shp_|The main shapefile containing the actual geometry of the layer|
+|_layer.shx_|A file containing the positional index of each shape in the main shapefile|
+|_layer.dbf_|A file containing the attribute table for each shape in the main shapefile|
 |layer.prj|A file containing coordinate system and projection format for the main shapefile|
 |layer.cpg|A file containing the character encoding for the .dbf file|
 
-*files highlighted red are mandatory
+*italicized files are mandatory
 
 
 
