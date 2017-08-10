@@ -13,6 +13,7 @@ File types:
 |layer.dbf|A file containing the attribute table for each shape in the main shapefile|
 |layer.prj|A file containing coordinate system and projection format for the main shapefile|
 |layer.cpg|A file containing the character encoding for the .dbf file|
+
 *files highlighted red are mandatory
 
 
