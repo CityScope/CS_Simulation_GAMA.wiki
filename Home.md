@@ -14,6 +14,9 @@ In order to create a GIS Map compatible with the CPG_CityScope_GAMA simulation, 
 
 *NOTE: italicized files are not mandatory
 
+For each of the layers described in the following pages, you will need to acquire a shapefile (.shp) along with the mandatory supporting files (.shx and .dbf). Acquiring .prj and .cpg files as well makes the data easier to use, but are not necessary to run the simulation. The name for each of the layers files is provided under the “File name” section in the layers page. The files for each GIS layer can be obtained online either for free or through a purchase. Many online datasets do not provide complete data, so gathering and editing your own might be necessary in order to model the area you are interested in. For detailed information on the file extensions mentioned above, please refer to https://en.wikipedia.org/wiki/Shapefile. 
+
+
 
 
 
