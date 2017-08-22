@@ -8,6 +8,6 @@ Buildings.extension (.shp, .shx, etc.)
 
 |Attribute Name|Input Type|Input Length|Description|
 |--------------|----------|------------|-----------|
-|Usage|String|‘O’ if the building is primarily a workspace, ‘R’ if the building is primarily residential|
+|Usage|String|‘O’: office, ‘R’: Residential|
 |Scale|String| 'S': small, 'M': Medium, 'L': large|
 |Floors|int | From 0 to 10|
