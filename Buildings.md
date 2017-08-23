@@ -11,3 +11,4 @@ Buildings.extension (.shp, .shx, etc.)
 |Usage|String|‘O’: office, ‘R’: Residential|
 |Scale|String| 'S': small, 'M': Medium, 'L': large|
 |Floors|int | From 0 to 10|
+|_Capicity_|int | From 0 to 10|
