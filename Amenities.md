@@ -8,7 +8,7 @@ amenities.extension (.shp, .shx, etc.)
 
 |Attribute Name|Input Type|Input Length|Description|
 |--------------|----------|------------|-----------|
-|amenity|String (text)|20 characters long|The type of amenity this is (e.g. ‘restaurant’, ‘pub’, ‘fast food’)|
-|name|String (text)|100 characters long|The name of the amenity (e.g. ‘Saul’s Deli’, ‘In-N-Out Burger’)|
+|Type|String (text)|20 characters long|The type of amenity this is (e.g. ‘restaurant’, ‘pub’, ‘fast food’)|
+|Name|String (text)|100 characters long|The name of the amenity (e.g. ‘Saul’s Deli’, ‘In-N-Out Burger’)|
 |Usage|String (text)|1 character long|Each object should have this set to 'A'|
 |Scale|String (text)|1 character long|TBD|
