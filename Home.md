@@ -18,5 +18,6 @@ In order to create a GIS Map compatible with the CPG_CityScope_GAMA simulation, 
 
 
 * [CityScope](CityScope)
-* [**CityScope :**](#CityScope) Use GAMA for whatever application domain you want.
+* [Game IT](Game IT)
+
 
