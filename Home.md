@@ -16,6 +16,8 @@ In order to create a GIS Map compatible with the CPG_CityScope_GAMA simulation, 
 |_layer.prj_|A file containing coordinate system and projection format for the main shapefile|
 |_layer.cpg_|A file containing the character encoding for the .dbf file|
 
+* [**Multiple application domains :**](#multiple-application-domains) Use GAMA for whatever application domain you want.
+
 The files for each GIS layer can be obtained online either for free or through a purchase. Many online datasets do not provide complete data, so gathering and editing your own might be necessary in order to model the area you are interested in. For detailed information on the file extensions mentioned above, please refer to https://en.wikipedia.org/wiki/Shapefile. 
 
 |File Type|Definition|
