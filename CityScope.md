@@ -1,18 +1,14 @@
 The files for each GIS layer can be obtained online either for free or through a purchase. Many online datasets do not provide complete data, so gathering and editing your own might be necessary in order to model the area you are interested in. For detailed information on the file extensions mentioned above, please refer to https://en.wikipedia.org/wiki/Shapefile. 
 
-|File Type|Definition|
+|File Type|Type|
 |---------|----------|
-|Buildings||
-|Roads||
-|Table Bounds||
-|Amenities||
-|Bounds||
+|Buildings.extension (.shp, .shx, etc.)|Polygons|
+|Roads.extension (.shp, .shx, etc.)|Polylines|
+|table_bounds.extension (.shp, .shx, etc.)|Polygon|
+|Amenities.extension (.shp, .shx, etc.)|Points|
+|Bounds.extension (.shp, .shx, etc.)|Polygon|
 
 # Building
-This layer represents the buildings present in the area you wish to model. This layer is a polygon type GIS vector dataset. 
-
-## File Name
-Buildings.extension (.shp, .shx, etc.)
 
 ## Attribute Table
 
@@ -24,10 +20,6 @@ Buildings.extension (.shp, .shx, etc.)
 |_Capicity_|int | From 0 to 10|
 
 # Road
-This layer represents the traffic network of the area you wish to model. This layer is a line type GIS vector dataset. The CPG_CityScope_GAMA simulation models pedestrian traffic flow, so any walkable pathway should be represented in this GIS layer.
-
-## File Name
-Roads.extension (.shp, .shx, etc.)
 
 ## Attribute Table
 The “Roads” layer has an empty attribute table.
