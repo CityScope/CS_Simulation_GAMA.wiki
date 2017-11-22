@@ -18,7 +18,7 @@ In order to create a GIS Map compatible with the CPG_CityScope_GAMA simulation, 
 
 For each of the layers described in the following pages, you will need to acquire a shapefile (.shp) along with the mandatory supporting files (.shx and .dbf). Acquiring .prj and .cpg files as well makes the data easier to use, but are not necessary to run the simulation. The name for each of the layers files is provided under the “File name” section in the layers page. The files for each GIS layer can be obtained online either for free or through a purchase. Many online datasets do not provide complete data, so gathering and editing your own might be necessary in order to model the area you are interested in. For detailed information on the file extensions mentioned above, please refer to https://en.wikipedia.org/wiki/Shapefile. 
 
-# Overview
+# Amenities Overview
 This layer represents lunch/dinner break options for each agent in the simulation. Each point will represent the location of a restaurant, convenience store, or supermarket for example - anywhere someone can sit down and eat. This layer is a point type GIS vector dataset.
 
 ## File Name
@@ -32,6 +32,15 @@ amenities.extension (.shp, .shx, etc.)
 |Name|String (text)|100 characters long|The name of the amenity (e.g. ‘Saul’s Deli’, ‘In-N-Out Burger’)|
 |Usage|String (text)|1 character long|Each object should have this set to 'A'|
 |Scale|String (text)|1 character long|TBD|
+
+# Bound Overview
+This layer represents the bounds of the simulation. Agents will not be able to exit this perimeter. This layer is a polygon type GIS vector dataset.
+
+## File Names
+Bounds.extension (.shp, .shx, etc.)
+
+## Attribute Table
+The “Bounds” layer has an empty attribute table.
 
 
 
