@@ -18,6 +18,14 @@ In order to create a GIS Map compatible with the CPG_CityScope_GAMA simulation, 
 
 The files for each GIS layer can be obtained online either for free or through a purchase. Many online datasets do not provide complete data, so gathering and editing your own might be necessary in order to model the area you are interested in. For detailed information on the file extensions mentioned above, please refer to https://en.wikipedia.org/wiki/Shapefile. 
 
+|File Type|Definition|
+|---------|----------|
+|Buildings||
+|Roads||
+|Table Bounds||
+|Amenities||
+|Bounds||
+
 # Building
 This layer represents the buildings present in the area you wish to model. This layer is a polygon type GIS vector dataset. 
 
