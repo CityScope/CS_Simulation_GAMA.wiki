@@ -12,9 +12,8 @@ Define the types of mobility modes for the project, including the vehicle charac
 ## Commuting Patterns
 Make assumptions about commuting behaviors: specifically, how many people would live and work in the district and those who commute in each day from outside of the district. Assumptions will also be made about behaviors with respect to people who enter and leave the district for other no-work activities (recreation, shopping, etc.)
 						
-# Agent Profiles
+## Agent Profiles
 Define the profiles of people, numbers, and origin and destination points as determined by places of living, work, and other activities - including people who live in the district and those who commute. Profiles of people living in each type of residential building, working in each type of commercial building, and attracted to 3rd places (students, young professionals, families, mid- career workers, senior executives, etc.). This information will be used to establish the behaviors of each agent type: where they live, where they work, and the "3rd places" that they visit.
 						
-## Agent-Based Modeling
-Construct an agent based model based on the material generated in previous part that will simulate the flows of people and vehicles in the district.
+
 
