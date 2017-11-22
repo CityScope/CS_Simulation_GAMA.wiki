@@ -2,6 +2,7 @@
 The CPG_CityScope_GAMA pedestrian simulation currently relies on GIS (Geographic Information System) data to define the virtual environment in which agents interact. In order to successfully run the CPG_CityScope_GAMA on an area of interest, it is necessary to properly gather and format the relevant GIS data. The following should provide a detailed documentation on how to gather and label the five GIS data layers required to successfully run the CPG_CityScope_GAMA simulation on any real world area of your choice. 
 
 In order to manipulate your GIS data we recommend using QGIS software (see http://www.qgis.org/en/site/).
+For detailled GIS data http://download.geofabrik.de/
 
 # Basic GIS Layer Structure
 In order to create a GIS Map compatible with the CPG_CityScope_GAMA simulation, you will need five GIS data ‘layers’. The GIS layers required to run the CPG_CityScope_GAMA simulation are vector layers, and will vary between point/line/polygon types. For more information on types of GIS data - specifically the types of vector GIS data - see https://www.gislounge.com/geodatabases-explored-vector-and-raster-data/. Each layer will be comprised of the same common file types and extensions. 
