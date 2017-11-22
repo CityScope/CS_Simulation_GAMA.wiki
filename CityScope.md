@@ -9,9 +9,6 @@ The files for each GIS layer can be obtained online either for free or through a
 |Bounds.extension (.shp, .shx, etc.)|Polygon|
 
 # Building
-
-## Attribute Table
-
 |Attribute Name|Input Type|Input Length|Description|
 |--------------|----------|------------|-----------|
 |Usage|String|‘O’: office, ‘R’: Residential|
@@ -20,26 +17,15 @@ The files for each GIS layer can be obtained online either for free or through a
 |_Capicity_|int | From 0 to 10|
 
 # Road
-
-## Attribute Table
 The “Roads” layer has an empty attribute table.
 
-# Overview
+# Table Bounds
 This layer represents the bounds of the CityMatrix grid inside of the simulation. This layer is a polygon type GIS vector dataset. If you wish to use the CityMatrix grid in your simulation, then choose the specific area you would like to modify using the CityMatrix grid during the simulation. If not, then choose any arbitrary space within the area of interest you have bounded, and draw a single polygon inside.
 
-## File Names
-table_bounds.extension (.shp, .shx, etc.)
-
-## Attribute Table
 The “table_bounds” layer has an empty attribute table.
 
 # Amenities
 This layer represents lunch/dinner break options for each agent in the simulation. Each point will represent the location of a restaurant, convenience store, or supermarket for example - anywhere someone can sit down and eat. This layer is a point type GIS vector dataset.
-
-## File Name
-amenities.extension (.shp, .shx, etc.)
-
-## Attribute Table
 
 |Attribute Name|Input Type|Input Length|Description|
 |--------------|----------|------------|-----------|
@@ -51,10 +37,6 @@ amenities.extension (.shp, .shx, etc.)
 # Bound 
 This layer represents the bounds of the simulation. Agents will not be able to exit this perimeter. This layer is a polygon type GIS vector dataset.
 
-## File Names
-Bounds.extension (.shp, .shx, etc.)
-
-## Attribute Table
 The “Bounds” layer has an empty attribute table.
 
 
