@@ -14,8 +14,7 @@ The files for each GIS layer can be obtained online either for free or through a
 |Usage|String|‘O’: office, ‘R’: Residential|
 |Scale|String| 'S': small, 'M': Medium, 'L': large|
 |Category|String| 'Uni': university, 'Shopping': commercial area, 'Restaurant': dining area, 'Night': nightlife, 'Park': communal greenspace, 'HS': high school, 'Cultural': areas of cultural significance
-|Floors|int | From 0 to 10|
-|_Capicity_|int | From 0 to 10|
+|Floors|int | From 0 to 100|
 
 # Road
 The “Roads” layer has an empty attribute table.
