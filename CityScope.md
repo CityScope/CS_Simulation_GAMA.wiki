@@ -2,10 +2,10 @@ The files for each GIS layer can be obtained online either for free or through a
 
 |File Type|Type|
 |---------|----------|
-|Buildings.extension (.shp, .shx, etc.)|Polygons|
-|Roads.extension (.shp, .shx, etc.)|Lines|
+|Buildings.extension (.shp, .shx, etc.)|Polygon|
+|Roads.extension (.shp, .shx, etc.)|Line|
 |table_bounds.extension (.shp, .shx, etc.)|Polygon|
-|Amenities.extension (.shp, .shx, etc.)|Points|
+|Amenities.extension (.shp, .shx, etc.)|Point|
 |Bounds.extension (.shp, .shx, etc.)|Polygon|
 
 # Building
