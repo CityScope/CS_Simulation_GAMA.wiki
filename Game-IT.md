@@ -1,3 +1,6 @@
+<div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/images/Game_IT.png" width="1000"/></div>
+
+
 An open source, multi-level and highly complex agent-based model simulating real life traffic flow has been developed using the Gama Platform. It models agent behaviours in different vehicle type travelling through a city. The main goal of this model is to show how the future mobility mode can change the local feel of the city. The model and the simulation output helps to see the impact of different mobility modes on traffic flow and congestion. During this workshop may tasks have been addressed, such as data collection and analysis, urban design refinement and land use definition, mobility modes and pathways, commuting patterns depending on agent profiles. It has been designed in close collaboration between the researchers of the Media Lab and a French research team using the GAMA platform. 
 
 ## Data Collection and Analysis
