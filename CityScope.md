@@ -1,5 +1,5 @@
-
-<div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/images/CityScope_Volpe_Table.png" width="1000"/></div>
+1. [Launch Gama](https://github.com/gama-platform/gama/wiki/Launching)
+2. [Import Model](https://github.com/gama-platform/gama/wiki/ImportingModels)
 
 
 
