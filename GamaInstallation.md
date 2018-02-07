@@ -2,7 +2,7 @@
 
 The current version of this model is compatible with the last binary of GAMA (not with the RC2).
 
-You can find nightly build GAMA here
+You can find a nightly build GAMA here
 [https://github.com/gama-platform/gama/releases/tag/latest](https://github.com/gama-platform/gama/releases/tag/latest)
 
 Also to be able to run this version you need to have a jdk1.8 version greater than 152.
