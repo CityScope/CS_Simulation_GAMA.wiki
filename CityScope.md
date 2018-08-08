@@ -1,8 +1,4 @@
-0. Install and launch GAMA ((see [Launch Gama](https://github.com/gama-platform/gama/wiki/Launching)))
-
-The current version of this model is compatible GAMA 1.8 
-
-You can find a nightly build GAMA here https://github.com/gama-platform/gama/releases/tag/latest
+0. Install and launch GAMA 1.8 ((see [Launch Gama](https://github.com/gama-platform/gama/wiki/Launching)))
 
 1. Import Gama Project
 
