@@ -1,4 +1,11 @@
 Once GAMA is launch (see [Launch Gama](https://github.com/gama-platform/gama/wiki/Launching))
+
+0. Install GAMA
+
+The current version of this model is compatible GAMA 1.8 
+
+You can find a nightly build GAMA here https://github.com/gama-platform/gama/releases/tag/latest
+
 1. Import Gama Project
 
 <div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/installation/1.png" width="1000"/></div>
