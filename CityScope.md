@@ -1,6 +1,4 @@
-Once GAMA is launch (see [Launch Gama](https://github.com/gama-platform/gama/wiki/Launching))
-
-0. Install GAMA
+0. Install and launch GAMA ((see [Launch Gama](https://github.com/gama-platform/gama/wiki/Launching)))
 
 The current version of this model is compatible GAMA 1.8 
 
