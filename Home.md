@@ -11,10 +11,6 @@ Agent Based Model running on the CityScope Volpe table using the GAMA Platform.
 
 
 # Basic GIS Layer Structure
-GIS dataset compatible with '''CS_CityScope_GAMA''': 5 GIS data ‘layers’ in an **shapeFile** format(). 
-
-The files for each GIS layer can be obtained online either for free or through a purchase. Many online datasets do not provide complete data, so gathering and editing your own might be necessary in order to model the area you are interested in. For detailed information on the file extensions mentioned above, please refer to https://en.wikipedia.org/wiki/Shapefile. 
-
 |File Type|Type|
 |---------|----------|
 |Buildings.extension (.shp, .shx, etc.)|Polygon|
