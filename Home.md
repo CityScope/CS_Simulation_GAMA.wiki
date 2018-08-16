@@ -4,13 +4,8 @@ Agent Based Model running on the CityScope Volpe table using the GAMA Platform.
 
 <div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/images/CityScope_Volpe_Table.png" width="1000"/></div>
 
-## References
-*Alonso, Luis, et al. "Cityscope: a data-driven interactive simulation tool for urban design. Use case volpe." International Conference on Complex Systems. Springer, Cham, 2018.*
+## Basic GIS Layer Structure
 
-
-
-
-# Basic GIS Layer Structure
 |File Type|Type|
 |---------|----------|
 |Buildings.extension (.shp, .shx, etc.)|Polygon|
@@ -19,7 +14,7 @@ Agent Based Model running on the CityScope Volpe table using the GAMA Platform.
 |Amenities.extension (.shp, .shx, etc.)|Point|
 |Bounds.extension (.shp, .shx, etc.)|Polygon|
 
-# Building
+### Building
 |Attribute Name|Input Type|Input Length|Description|
 |--------------|----------|------------|-----------|
 |Usage|String|‘O’: office, ‘R’: Residential|
@@ -27,13 +22,13 @@ Agent Based Model running on the CityScope Volpe table using the GAMA Platform.
 |Category|String| 'Uni': university, 'Shopping': commercial area, 'Restaurant': dining area, 'Night': nightlife, 'Park': communal greenspace, 'HS': high school, 'Cultural': areas of cultural significance
 |Floors|int | From 0 to 100|
 
-# Road
+### Road
 The “Roads” layer has an empty attribute table.
 
-# Table Bounds
+### Table Bounds
 This layer represents the bounds of the CityMatrix grid inside of the simulation. This layer is a polygon type GIS vector dataset. If you wish to use the CityMatrix grid in your simulation, then choose the specific area you would like to modify using the CityMatrix grid during the simulation. If not, then choose any arbitrary space within the area of interest you have bounded, and draw a single polygon inside.
 
-# Amenities
+### Amenities
 Point representing lunch/dinner break options for each agent in the simulation. Each point will represent the location of a restaurant, convenience store, or supermarket for example - anywhere someone can sit down and eat. 
 
 |Attribute Name|Input Type|Input Length|Description|
@@ -43,12 +38,12 @@ Point representing lunch/dinner break options for each agent in the simulation. 
 |Usage|String (text)|1 character long|Each object should have this set to 'A'|
 |Scale|String (text)|1 character long|TBD|
 
-# Bound 
+### Bound 
 This layer represents the bounds of the simulation. Agents will not be able to exit this perimeter. This layer is a polygon type GIS vector dataset.
 
 The “Bounds” layer has an empty attribute table.
 
-#Agent Based Litterature
+# Agent Based Litterature
 
 Here is some litterature about the Agent Based Modelling approach.
 
@@ -70,6 +65,9 @@ Here is some litterature about the Agent Based Modelling approach.
 **GIS Editor**: We recommend using QGIS software (see http://www.qgis.org/en/site/) to manipulate your GIS data
 
 **GIS Data**: For detailled GIS data http://download.geofabrik.de/
+
+## References
+*Alonso, Luis, et al. "Cityscope: a data-driven interactive simulation tool for urban design. Use case volpe." International Conference on Complex Systems. Springer, Cham, 2018.*
 
 
 
