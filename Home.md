@@ -6,24 +6,12 @@ Agent Based Model running on the CityScope Volpe table using the GAMA Platform.
 
 ## References
 *Alonso, Luis, et al. "Cityscope: a data-driven interactive simulation tool for urban design. Use case volpe." International Conference on Complex Systems. Springer, Cham, 2018.*
-# Introduction
-The CPG_CityScope_GAMA pedestrian simulation currently relies on GIS (Geographic Information System) data. In order to successfully run the CPG_CityScope_GAMA on an area of interest, it is necessary to properly gather and format the relevant GIS data. The following should provide a detailed documentation on how to gather and label the five GIS data layers required to successfully run the CPG_CityScope_GAMA simulation on any real world area of your choice. 
 
-**GIS Editor**: We recommend using QGIS software (see http://www.qgis.org/en/site/) to manipulate your GIS data
 
-**GIS Data**: For detailled GIS data http://download.geofabrik.de/
+
 
 # Basic GIS Layer Structure
-In order to create a GIS Map compatible with the CPG_CityScope_GAMA simulation, you will need 5 GIS data ‘layers’. 
-
-|File Type|Definition|
-|---------|----------|
-|layer.shp|The main shapefile containing the actual geometry of the layer|
-|layer.shx|A file containing the positional index of each shape in the main shapefile|
-|layer.dbf|A file containing the attribute table for each shape in the main shapefile|
-|_layer.prj_|A file containing coordinate system and projection format for the main shapefile|
-|_layer.cpg_|A file containing the character encoding for the .dbf file|
-
+GIS dataset compatible with '''CS_CityScope_GAMA''': 5 GIS data ‘layers’ in an **shapeFile** format(). 
 
 The files for each GIS layer can be obtained online either for free or through a purchase. Many online datasets do not provide complete data, so gathering and editing your own might be necessary in order to model the area you are interested in. For detailed information on the file extensions mentioned above, please refer to https://en.wikipedia.org/wiki/Shapefile. 
 
@@ -49,10 +37,8 @@ The “Roads” layer has an empty attribute table.
 # Table Bounds
 This layer represents the bounds of the CityMatrix grid inside of the simulation. This layer is a polygon type GIS vector dataset. If you wish to use the CityMatrix grid in your simulation, then choose the specific area you would like to modify using the CityMatrix grid during the simulation. If not, then choose any arbitrary space within the area of interest you have bounded, and draw a single polygon inside.
 
-The “table_bounds” layer has an empty attribute table.
-
 # Amenities
-This layer represents lunch/dinner break options for each agent in the simulation. Each point will represent the location of a restaurant, convenience store, or supermarket for example - anywhere someone can sit down and eat. This layer is a point type GIS vector dataset.
+Point representing lunch/dinner break options for each agent in the simulation. Each point will represent the location of a restaurant, convenience store, or supermarket for example - anywhere someone can sit down and eat. 
 
 |Attribute Name|Input Type|Input Length|Description|
 |--------------|----------|------------|-----------|
@@ -85,7 +71,9 @@ Here is some litterature about the Agent Based Modelling approach.
 
 <div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/litterature/AAAI17_1.png" width="1000"/></div>
 
+**GIS Editor**: We recommend using QGIS software (see http://www.qgis.org/en/site/) to manipulate your GIS data
 
+**GIS Data**: For detailled GIS data http://download.geofabrik.de/
 
 
 
