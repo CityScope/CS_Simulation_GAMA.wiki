@@ -5,6 +5,11 @@ ABM can leverage the new data opportunities to create large city scale simulatio
 
 <div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/images/CityScope_Volpe_Table.png" width="1000"/></div>
 
+GAMA models are built on top of GIS layers that build geography of the model’s world.  An overview of the GIS layer structure and object attributes used for CityScope models is below.
+
+If you are new to GIS, see below.
+
+
 ## Basic GIS Layer Structure
 
 |File Type|Type|
@@ -62,9 +67,14 @@ Here is some literature about the Agent Based Modelling approach.
 
 <div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/litterature/AAAI17_1.png" width="1000"/></div>
 
-**GIS Editor**: We recommend using QGIS software (see http://www.qgis.org/en/site/) to manipulate your GIS data
+# Getting Started With GIS
 
-**GIS Data**: For detailled GIS data http://download.geofabrik.de/
+
+**GIS Editor**: We recommend downloading and using the QGIS software (see http://www.qgis.org/en/site/) to manipulate your GIS data.
+
+To learn the fundamentals of GIS and the QGIS software, we recommend this presentation: http://training.datapolitan.com/qgis-training/Introduction_to_GIS_Fundamentals
+
+**GIS Data**: For detailed GIS data http://download.geofabrik.de/
 
 ## References
 *Alonso, Luis, et al. "Cityscope: a data-driven interactive simulation tool for urban design. Use case volpe." International Conference on Complex Systems. Springer, Cham, 2018.*
