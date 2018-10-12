@@ -2,7 +2,7 @@ Any customoization of the orginal CityScope Volpe is more than welcome.
 
 This model [Custom Model](https://github.com/CityScope/CS_Simulation_GAMA/blob/master/CS_CityScope_GAMA/models/CityScope_Custom_Template.gaml) gives you the possibility to inherits from the initial model and to populate it with any new species of your choice. 
 
-# Custome your model
+# Customize your model
 Here is the different step in order to run your custom species on top of the original model
  ## Import the orginal model. 
 This will give you access to all the feature of the original model
@@ -22,7 +22,7 @@ species CustomSpecies skills:[moving]{
   }
 }
 `````
-## Initiate custom species.
+## Initialize custom species.
 In this case we create 10 instances of CustomSpecies. The initialization of the imported model will also be called.
 `````
 global{
@@ -54,7 +54,3 @@ experiment customizedExperiment type:gui parent:CityScopeMain{
 ## Run it!
 
 <div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/custom/customExpe.png" width="1000"/></div>
-
-
-
-
