@@ -1,9 +1,8 @@
 # [CityScope](https://github.com/mitmedialab/CityScope_GAMA/wiki/CityScope)
 
-Agent Based Model running on the CityScope Volpe table using the GAMA Platform. 
-ABM can leverage the new data opportunities to create large city scale simulation models of urban populations using census or survey data to generate realistic synthetic population. The demographics and daily activity closely mirrors those of the actual population. Movement and behavior of thousands of individual interacting agents can be modelled at a fine level of granularity in space and time. 
+ <div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/images/CityScope_Volpe_Table.png" width="1000"/></div>
 
-<div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/images/CityScope_Volpe_Table.png" width="1000"/></div>
+References: _Grignard, A., Alonso, L., Taillandier, P., Gaudou, B., Nguyen-Huu, T., Gruel, W., & Larson, K. (2018, July). The Impact of New Mobility Modes on a City: A Generic Approach Using ABM. In International Conference on Complex Systems (pp. 272-280). Springer, Cham._
 
 GAMA models are built on top of GIS layers that build geography of the model’s world.  An overview of the GIS layer structure and object attributes used for CityScope models is below.
 
