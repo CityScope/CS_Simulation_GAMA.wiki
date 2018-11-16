@@ -37,3 +37,12 @@ Point representing lunch/dinner break options for each agent in the simulation. 
 ### Bound 
 Represents the bounds of the simulation. Agents will not be able to exit this perimeter.
 Empty attribute table.
+
+# Getting Started With GIS
+
+
+**GIS Editor**: We recommend downloading and using the QGIS software (see http://www.qgis.org/en/site/) to manipulate your GIS data.
+
+To learn the fundamentals of GIS and the QGIS software, we recommend this presentation: http://training.datapolitan.com/qgis-training/Introduction_to_GIS_Fundamentals
+
+**GIS Data**: For detailed GIS data http://download.geofabrik.de/
