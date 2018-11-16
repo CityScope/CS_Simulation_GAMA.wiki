@@ -1,3 +1,5 @@
+GAMA models are built on top of GIS layers that build geography of the model’s world.  An overview of the GIS layer structure and object attributes used for CityScope models is below.
+
 ## Basic GIS Layer Structure
 
 |File Type|Type|
