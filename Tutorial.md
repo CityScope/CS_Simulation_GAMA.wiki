@@ -19,6 +19,12 @@ Here is the link to download the compatible version of GAMA (take the GAMA 1.8 R
 
 Running GAMA for the first time requires that you launch the application (Gama.app on MacOS X, Gama.exe on Windows, Gama on Linux, located in the folder called Gama once you have unzipped the archive). Other folders and files are present here, but you don't have to care about them for the moment. In case you are unable to launch the application, of if error messages appear, please refer to the installation or troubleshooting instructions.
 
-## Import an already existing Project
-Download this .zip file: https://github.com/CityScope/CS_Simulation_GAMA/archive/master.zip
+## Import Project in GAMA
+
+### Download this .zip file and unzip it
+https://github.com/CityScope/CS_Simulation_GAMA/archive/master.zip
+It will create a folder call ````CS_Simulation_GAMA-master````
+
+### Run Gama 
+Double click on Gama.app on MacOS X, Gama.exe on Windows, Gama on Linux (on Mac OS X you will have to double click on the Gama.app and click Open (as it's not a native Apple Software)
 
