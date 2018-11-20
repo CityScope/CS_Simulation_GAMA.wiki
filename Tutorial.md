@@ -26,5 +26,35 @@ https://github.com/CityScope/CS_Simulation_GAMA/archive/master.zip
 It will create a folder call ````CS_Simulation_GAMA-master````
 
 ### Run Gama 
+0. Open Gama
 Double click on Gama.app on MacOS X, Gama.exe on Windows, Gama on Linux (on Mac OS X you will have to double click on the Gama.app and click Open (as it's not a native Apple Software)
+
+A pop up window will ask to choose a WorkSpace (e.g Documents/GamaWorkspace) or use the browse button to choose a workspace (this is the folder where will be store your project) then press OK
+
+<div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/installation/0.png" width="500"/></div>
+
+
+1. Import Gama Project
+Right click on User Models->Import->GAMA Project ...
+
+<div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/installation/1.png" width="1000"/></div>
+
+2. Select Project directory
+Go to the palce where you have unarchive the project (folder call ````CS_Simulation_GAMA-master````) and choose ````CS_CityScope_GAMA````
+<div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/installation/2.png" width="1000"/></div>
+
+3. Go to your GitHub folder and select ```CS_CityScope_GAMA``` directory.
+
+<div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/installation/3.png" width="1000"/></div>
+
+4. Click Finish
+
+<div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/installation/4.png" width="1000"/></div>
+
+5. In User Models you now have a project called CityScope_GAMA, to run the model open ```CityScope_GAMA/models/CityScope_main.gaml``` and Run the experiment ```CityScopeMain```
+<div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/installation/5.png" width="1000"/></div>
+
+6. Run the simulation by clicking on play
+
+<div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/installation/6.png" width="1000"/></div>
 
