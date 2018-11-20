@@ -52,9 +52,9 @@ Go to the palce where you have unarchive the project (folder call ````CS_Simulat
 <div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/installation/4.png" width="1000"/></div>
 
 5. In User Models you now have a project called CityScope_GAMA, to run the model open ```CityScope_GAMA/models/CityScope_main.gaml``` and Run the experiment ```gameit```
-<div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/installation/5.png" width="1000"/></div>
+<div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/installation/5_GameIT.png" width="1000"/></div>
 
 6. Run the simulation by clicking on play
 
-<div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/installation/6.png" width="1000"/></div>
+<div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/installation/6_GameIT.png" width="1000"/></div>
 
