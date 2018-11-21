@@ -1,10 +1,9 @@
 The goal of this tutorial is to give the possibility to be familiar with modelling practice by:
 
 1. Installing a programming Software on its personnal computer
-2. Run a specific model (already implemented)
-3. Export specific indicator from a simulation
-4. Modify the input of the model for a specific configuration
+2. Modify the input of the model for a specific configuration using SpreadSheet (.csv)
 
+# Installing a programming Software on Running it on its personnal computer
 ## Downloading GAMA
 
 Here is the link to download the compatible version of GAMA (take the GAMA 1.8 Release Candidate 2)
@@ -58,3 +57,4 @@ Go to the palce where you have unarchive the project (folder call ````CS_Simulat
 
 <div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/installation/6_GameIT.png" width="1000"/></div>
 
+# Modify the input of the model for a specific configuration using SpreadSheet (.csv)
