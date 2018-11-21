@@ -12,7 +12,7 @@ This part consists in being familiar with the usage of Software for simulation p
 * Modify the initial configuration
 
 
-# Installing a programming Software on Running it on its personnal computer
+# Task 1: Run a Simulation (30 min)
 ## Download 
 ### GAMA
 Here is the link to download the compatible version of GAMA (take the GAMA 1.8 Release Candidate 2)
@@ -68,4 +68,19 @@ After 1500 iterations a file called mobility.csv is created in the folder result
 
 <div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/installation/results.png" width="1000"/></div> 
 
-# Modify the input of the model for a specific configuration using SpreadSheet (.csv)
+# Task 2: Analyse a Simulation (10 min)
+By looking at mobility.csv plot a diagram whowing the usage of walk, bike, car, and bus. 
+Which one is the most used in the configuration?
+
+# Task 3: Change initial condition (10min)
+In the folder ````includes/Game_IT/````you will find 4 different files that can be edited to change the initial condition of the model
+* ActivityPerProfile.csv
+* CriteriaFile.csv
+* Modes.csv
+* Profiles.csv
+
+<div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/installation/inputs.png" width="1000"/></div>
+
+In ````Modes.csv```` change some value in order to see the impact on the global results
+Example: Change the price/km for the walking mode to 1, rerun the simulation and see the impact in the new file mobility.csv.
+What change do you see?
