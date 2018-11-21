@@ -1,16 +1,21 @@
 The goal of this tutorial is to give the possibility to be familiar with modelling practice by:
 
-1. Installing a programming Software on its personnal computer (30 min)
+1. Installing a programming Software on its personnal computer
+
 This part consists in being familiar with the usage of Software for simulation purpose. The different steps are the following one:
 * Installing a Software
 * Downloading a specific Project and Import it in the Software
 * Run the simulation
 * See the output of the simulation in a SpreadSheet
 
-2. Analysis and Modify the input of the model 
-* Analyse the output of the initial configuration 
-* Modify the initial configuration
+2. Analysis the output of the model 
 
+This part consists in  analysing the output of the initial configuration by ploting the result of the simulation in a diagram
+
+
+3. Modify the input of the model 
+
+This part consists in modifying the initial configuration by modifying the initial condition in a text file.
 
 # Task 1: Run a Simulation (30 min)
 ## Download 
