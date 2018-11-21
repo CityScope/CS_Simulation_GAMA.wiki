@@ -10,8 +10,8 @@ This part consists in being familiar with the usage of Software for simulation p
 2. Modify the input of the model for a specific configuration using SpreadSheet (.csv)
 
 # Installing a programming Software on Running it on its personnal computer
-## Download GAMA
-
+## Download 
+### GAMA
 Here is the link to download the compatible version of GAMA (take the GAMA 1.8 Release Candidate 2)
 
 [Mac OS X (Java Embedded)](https://github.com/gama-platform/gama/releases/download/v1.8-rc2/GAMA1.8_RC2_EmbeddedJDK_MacOS.zip)
@@ -20,13 +20,12 @@ Here is the link to download the compatible version of GAMA (take the GAMA 1.8 R
 
 [Ubuntu (Java Embedded)](https://github.com/gama-platform/gama/releases/download/v1.8-rc2/GAMA1.8_RC2_EmbeddedJDK_Linux_64bits.zip)
 
-## Download CityScope Project (that will then be imported in GAMA)
-
-### Download this .zip file and unzip it
+### CityScope Project (that will then be imported in GAMA)
+ Download this .zip file and unzip it
 https://github.com/CityScope/CS_Simulation_GAMA/archive/master.zip
 It will create a folder call ````CS_Simulation_GAMA-master````
 
-### Run Gama 
+## Run Gama 
 Running GAMA for the first time requires that you launch the application (Gama.app on MacOS X, Gama.exe on Windows, Gama on Linux, located in the folder called Gama once you have unzipped the archive). Other folders and files are present here, but you don't have to care about them for the moment. In case you are unable to launch the application, of if error messages appear, please refer to the installation or troubleshooting instructions.
 
 0. Open Gama
@@ -60,5 +59,10 @@ Go to the palce where you have unarchive the project (folder call ````CS_Simulat
 6. Run the simulation by clicking on play
 
 <div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/installation/6_GameIT.png" width="1000"/></div>
+
+7. Read the results file
+After 1500 iterations a file called mobility.csv is created in the folder results 
+
+<div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/installation/results.png" width="1000"/></div> 
 
 # Modify the input of the model for a specific configuration using SpreadSheet (.csv)
