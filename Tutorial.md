@@ -1,6 +1,12 @@
 The goal of this tutorial is to give the possibility to be familiar with modelling practice by:
 
-1. Installing a programming Software on its personnal computer
+1. Installing a programming Software on its personnal computer (25 min)
+This part consists in being familiar with the usage of Software for simulation purpose. The different steps are the following one:
+* Installing a Software
+* Downloading a specific Project and Import it in the Software
+* Run the simulation
+* See the output of the simulation in a SpreadSheet
+
 2. Modify the input of the model for a specific configuration using SpreadSheet (.csv)
 
 # Installing a programming Software on Running it on its personnal computer
