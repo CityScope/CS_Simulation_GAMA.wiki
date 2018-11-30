@@ -3,6 +3,23 @@ An open source, multi-level agent-based model simulating real life traffic flow 
 
 <div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/images/Game_IT.png" width="1000"/></div>
 
+
+<div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/images/Game_IT_2017_Next_Step/Arnaud Grignard-_Game_IT_2017_Next_Step.016.jpeg" width="1000"/></div>
+
+<div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/images/Game_IT_2017_Next_Step/Arnaud Grignard-_Game_IT_2017_Next_Step.017.jpeg" width="1000"/></div>
+
+<div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/images/Game_IT_2017_Next_Step/Arnaud Grignard-_Game_IT_2017_Next_Step.018.jpeg" width="1000"/></div>
+
+<div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/images/Game_IT_2017_Next_Step/Arnaud Grignard-_Game_IT_2017_Next_Step.019.jpeg" width="1000"/></div>
+
+<div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/images/Game_IT_2017_Next_Step/Arnaud Grignard-_Game_IT_2017_Next_Step.020.jpeg" width="1000"/></div>
+
+<div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/images/Game_IT_2017_Next_Step/Arnaud Grignard-_Game_IT_2017_Next_Step.021.jpeg" width="1000"/></div>
+
+<div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/images/Game_IT_2017_Next_Step/Arnaud Grignard-_Game_IT_2017_Next_Step.022.jpeg" width="1000"/></div>
+
+<div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/images/Game_IT_2017_Next_Step/Arnaud Grignard-_Game_IT_2017_Next_Step.023.jpeg" width="1000"/></div>
+
 ## GIS Data 
 A GIS description of the proposed urban plan made of building and roads. 
 Uses of each building (types of residential, types of office, 3rd places schools, cultural facilities, types of parks, etc).
