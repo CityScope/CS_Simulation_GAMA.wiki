@@ -10,6 +10,8 @@ Here is some literature about the Agent Based Modelling approach.
 
 * Gama Platform: **_Grignard, A., Taillandier, P., Gaudou, B., Vo, D. A., Huynh, N. Q., & Drogoul, A. (2013, December). GAMA 1.6: Advancing the art of complex agent-based modeling and simulation. In International Conference on Principles and Practice of Multi-Agent Systems (pp. 117-131). Springer, Berlin, Heidelberg._**
 
+* Methodlogy to build an ABM: **_Rixon, A., Moglia, M., & Burn, S. (2005, March). Bottom-up approaches to building agent-based models: discussing the need for a platform. In Proceedings of the Joint Conference on Multi-Agent Modelling for Environmental Management._**
+
 
 
 
