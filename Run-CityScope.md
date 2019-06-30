@@ -1,4 +1,4 @@
-0. Install and launch GAMA 1.8 ((see [Launch Gama](https://github.com/gama-platform/gama/wiki/Launching)))
+0. Install and launch [Gama 1.8](https://gama-platform.github.io/download) ((see [Launch Gama](https://github.com/gama-platform/gama/wiki/Launching)))
 
 1. Import Gama Project
 
