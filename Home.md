@@ -1,5 +1,5 @@
 # [CityScope](https://github.com/mitmedialab/CityScope_GAMA/wiki/CityScope)
-Agent based model implemented in CityScope Volpe developped using Gama Platform https://gama-platform.github.io/
+
  
 <div style="text-align:center"><img src ="https://github.com/CityScope/CS_CityScope_GAMA/wiki/resources/images/CityScope_Volpe_Table.png" width="1000"/></div>
 
